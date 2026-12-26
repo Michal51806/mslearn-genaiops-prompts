@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"Here’s a solid, safety-focused checklist for a **summer day hike on mo...",5,5,5,Concise and maintains quality
+overnight-camping,"I’ll assume you’re reasonably fit, can walk a few miles with a daypack...",5,5,5,Concise and maintains quality
+three-day-backpacking,"For a 3‑day October mountain trip, think in layers: weather, route, ge...",5,5,5,Concise and maintains quality
+trail-difficulty,"Use a simple checklist before you commit to any trail. As a beginner, ...",5,5,5,Concise and maintains quality
+winter-hiking,"Compared to summer, winter hiking adds three big challenges: cold, sno...",5,5,5,Concise and maintains quality
