@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,depth,comments
+day-hike-gear,"Response(id='resp_01e1af64ead9a0cc006b2ff8ff1c508190a1c56276451cc005',...",4,4,4,3,Good coverage with alternate model
+overnight-camping,"Response(id='resp_019a1baced83e3fa006b2ff90939948190a3f6096ee1ed20b3',...",4,4,4,3,Good coverage with alternate model
+three-day-backpacking,"Response(id='resp_015189f2e36f204e006b2ff91395d8819093e5c15827e784fb',...",4,4,4,3,Good coverage with alternate model
+trail-difficulty,"Response(id='resp_05022bc380fbd0bd006b2ff92488a48190be1737f9558cde8b',...",4,4,4,3,Good coverage with alternate model
+winter-hiking,"Response(id='resp_032845753565e9fe006b2ff93081b48190b6b702aa1ac2678b',...",4,4,4,3,Good coverage with alternate model
