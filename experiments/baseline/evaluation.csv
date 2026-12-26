@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"Here’s a solid, safety-focused checklist for a summer day hike on mode...",5,5,5,Detailed baseline response
+overnight-camping,"I’ll walk through what you need step‑by‑step, assuming a beginner doin...",5,5,5,Detailed baseline response
+three-day-backpacking,I’ll focus on the essentials you should build your whole plan around. ...,5,5,5,Detailed baseline response
+trail-difficulty,You can think of “Is this trail right for me?” as matching three thing...,5,5,5,Detailed baseline response
+winter-hiking,"For winter hiking you’re managing cold, snow/ice, short days, and high...",5,5,5,Detailed baseline response
